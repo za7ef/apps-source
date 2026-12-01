@@ -474,6 +474,36 @@
         }
       ],
       "appPermissions": {}
+    },
+    {
+      "name": "Nexus Term",
+      "bundleIdentifier": "com.za7ef.nexusterm",
+      "developerName": "za7ef",
+      "subtitle": "مراقب نظام وطرفية بأسلوب الخيال العلمي",
+      "localizedDescription": "مراقب نظام لأجهزة آيفون بواجهة خيال علمي مستوحاة من eDEX-UI: لوحات حية للمعالج والذاكرة والتخزين والبطارية والشبكة، وخريطة عالم شبكية، وطرفية بأوامر مدمجة وكيبورد على الشاشة، ومتصفح داخلي بتبويبات، ومدير ملفات خاص بالتطبيق، مع أصوات eDEX-UI الأصلية وخمسة ثيمات.",
+      "iconURL": "https://raw.githubusercontent.com/za7ef/apps-source/main/icons/nexus-term.png",
+      "tintColor": "#AACFD1",
+      "category": "developer",
+      "version": "1.0",
+      "versionDate": "2026-12-01T21:53:37Z",
+      "versionDescription": "الإصدار الأول من Nexus Term:\n\n- لوحات حية للمعالج (لكل نواة) والذاكرة والتخزين والبطارية والحرارة والشبكة، مع رسوم بيانية.\n- خريطة عالم شبكية تعرض الموقع التقريبي للعنوان العام، ويمكن إيقافها من الإعدادات.\n- طرفية بأوامر مدمجة: sysinfo وcpu وmem وnet وip وping وcurl وnslookup وls وcd وcat وmkdir وrm وmv وcp وopen وغيرها. اكتب help لعرض القائمة.\n- كيبورد ظاهر على الشاشة بنمط eDEX-UI، مع خيار استخدام كيبورد الجهاز.\n- متصفح داخلي بتبويبات، تُفتح فيه كل الروابط ومنها النوافذ الجديدة، وتُحفظ تنزيلاته داخل التطبيق.\n- مدير ملفات خاص بالتطبيق مع معاينة داخلية للصور والفيديو والصوت وPDF والنصوص.\n- شاشة إقلاع متحركة، وأصوات eDEX-UI الأصلية، وتأثير شاشة CRT، وخمسة ثيمات.",
+      "downloadURL": "https://github.com/za7ef/nexus-term/releases/download/v1.0-b1/NexusTerm-1.0-b1.ipa",
+      "size": 2697773,
+      "versions": [
+        {
+          "bundleIdentifier": "com.za7ef.nexusterm",
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-01T21:53:37Z",
+          "localizedDescription": "الإصدار الأول من Nexus Term:\n\n- لوحات حية للمعالج (لكل نواة) والذاكرة والتخزين والبطارية والحرارة والشبكة، مع رسوم بيانية.\n- خريطة عالم شبكية تعرض الموقع التقريبي للعنوان العام، ويمكن إيقافها من الإعدادات.\n- طرفية بأوامر مدمجة: sysinfo وcpu وmem وnet وip وping وcurl وnslookup وls وcd وcat وmkdir وrm وmv وcp وopen وغيرها. اكتب help لعرض القائمة.\n- كيبورد ظاهر على الشاشة بنمط eDEX-UI، مع خيار استخدام كيبورد الجهاز.\n- متصفح داخلي بتبويبات، تُفتح فيه كل الروابط ومنها النوافذ الجديدة، وتُحفظ تنزيلاته داخل التطبيق.\n- مدير ملفات خاص بالتطبيق مع معاينة داخلية للصور والفيديو والصوت وPDF والنصوص.\n- شاشة إقلاع متحركة، وأصوات eDEX-UI الأصلية، وتأثير شاشة CRT، وخمسة ثيمات.",
+          "downloadURL": "https://github.com/za7ef/nexus-term/releases/download/v1.0-b1/NexusTerm-1.0-b1.ipa",
+          "size": 2697773,
+          "minOSVersion": "17.0",
+          "prerelease": false,
+          "beta": false
+        }
+      ],
+      "appPermissions": {}
     }
   ],
   "news": []
