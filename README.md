@@ -19,6 +19,7 @@ https://raw.githubusercontent.com/za7ef/apps-source/main/source.json
 | صوت لايت (Sawt Lite) | `com.za7ef.sawt.lite` |
 | مشغّلي | `com.mohammed.mushaghili` |
 | GTV Emu | `com.za7ef.gtvemu` |
+| Nexus Term | `com.za7ef.nexusterm` |
 
 ## التحديث التلقائي
 

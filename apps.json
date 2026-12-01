@@ -88,6 +88,16 @@
       "tintColor": "#FF9830",
       "category": "games",
       "includePrereleases": false
+    },
+    {
+      "repo": "za7ef/nexus-term",
+      "name": "Nexus Term",
+      "subtitle": "مراقب نظام وطرفية بأسلوب الخيال العلمي",
+      "localizedDescription": "مراقب نظام لأجهزة آيفون بواجهة خيال علمي مستوحاة من eDEX-UI: لوحات حية للمعالج والذاكرة والتخزين والبطارية والشبكة، وخريطة عالم شبكية، وطرفية بأوامر مدمجة وكيبورد على الشاشة، ومتصفح داخلي بتبويبات، ومدير ملفات خاص بالتطبيق، مع أصوات eDEX-UI الأصلية وخمسة ثيمات.",
+      "icon": "icons/nexus-term.png",
+      "tintColor": "#AACFD1",
+      "category": "developer",
+      "includePrereleases": false
     }
   ]
 }
