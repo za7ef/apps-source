@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """ينشئ ملف source.json من آخر إصدارات GitHub التي تحتوي على ملفات IPA."""
-import json, os, plistlib, re, sys, tempfile, urllib.request, zipfile
+import json, os, plistlib, re, sys, tempfile, urllib.error, urllib.request, zipfile
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 RAW = "https://raw.githubusercontent.com/za7ef/apps-source/main/"
@@ -44,7 +44,16 @@ def main():
     apps = []
     for app in cfg["apps"]:
         versions = []
-        for rel in api(f"repos/{app['repo']}/releases?per_page=30"):
+        try:
+            releases = api(f"repos/{app['repo']}/releases?per_page=30")
+        except urllib.error.HTTPError as e:
+            # مستودع خاص أو محذوف: يُبقى إدخاله السابق كما هو بدل إيقاف تحديث المصدر كله
+            prev = next((a for a in old.values() if a.get("name") == app["name"]), None)
+            print("تعذّرت قراءة", app["repo"], e.code, "— يُبقى الإدخال السابق" if prev else "", file=sys.stderr)
+            if prev:
+                apps.append(prev)
+            continue
+        for rel in releases:
             if rel["draft"] or (rel["prerelease"] and not app["includePrereleases"]):
                 continue
             # «asset» اختياري: اسم ملف IPA بعينه عندما يضم الإصدار أكثر من تطبيق (مثل Sawt.ipa وSawtLite.ipa)
