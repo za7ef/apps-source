@@ -484,12 +484,24 @@
       "iconURL": "https://raw.githubusercontent.com/za7ef/apps-source/main/icons/nexus-term.png",
       "tintColor": "#AACFD1",
       "category": "developer",
-      "version": "1.8",
-      "versionDate": "2026-12-02T00:47:08Z",
-      "versionDescription": "الإصدار 1.8:\n\n- الذكاء الاصطناعي لا يرد داخل الطرفية: الإدخال غير المعروف يعرض «الأمر غير موجود. اكتب help» مع تلميح لأمر ai، والمحادثة في نافذة ai فقط، و«ai سؤال» يفتح النافذة ويرسل السؤال فيها.\n- اسم المساعد ثابت «Nexus» بالحروف اللاتينية في كل الردود.\n- عداد التبويبات في رأس المتصفح يتحدث مع فتح التبويبات وإغلاقها، بصيغة الجمع العربية الصحيحة.",
-      "downloadURL": "https://github.com/za7ef/nexus-term/releases/download/v1.8-b13/NexusTerm-1.8-b13.ipa",
-      "size": 3249374,
+      "version": "1.9",
+      "versionDate": "2026-12-02T01:08:22Z",
+      "versionDescription": "الإصدار 1.9:\n\n- إصلاح الكتابة بكيبورد التطبيق في حقول صفحات الويب: الحروف العربية والإنجليزية والحذف وزر الإدخال تصل للحقل مباشرة.\n- خيار جديد في الإعدادات لاستخدام كيبورد الجهاز في صفحات الويب فقط.\n- سحب الملفات في مدير الملفات يتبع الإصبع في الواجهة العربية، واكتشاف المجلد وخط الإدراج يطابقان مكان الإصبع في القائمة والأيقونات.",
+      "downloadURL": "https://github.com/za7ef/nexus-term/releases/download/v1.9-b15/NexusTerm-1.9-b15.ipa",
+      "size": 3250033,
       "versions": [
+        {
+          "bundleIdentifier": "com.za7ef.nexusterm",
+          "version": "1.9",
+          "buildVersion": "15",
+          "date": "2026-12-02T01:08:22Z",
+          "localizedDescription": "الإصدار 1.9:\n\n- إصلاح الكتابة بكيبورد التطبيق في حقول صفحات الويب: الحروف العربية والإنجليزية والحذف وزر الإدخال تصل للحقل مباشرة.\n- خيار جديد في الإعدادات لاستخدام كيبورد الجهاز في صفحات الويب فقط.\n- سحب الملفات في مدير الملفات يتبع الإصبع في الواجهة العربية، واكتشاف المجلد وخط الإدراج يطابقان مكان الإصبع في القائمة والأيقونات.",
+          "downloadURL": "https://github.com/za7ef/nexus-term/releases/download/v1.9-b15/NexusTerm-1.9-b15.ipa",
+          "size": 3250033,
+          "minOSVersion": "17.0",
+          "prerelease": false,
+          "beta": false
+        },
         {
           "bundleIdentifier": "com.za7ef.nexusterm",
           "version": "1.8",
@@ -534,18 +546,6 @@
           "localizedDescription": "الإصدار 1.5:\n\n- كيبورد واحد فقط في أي وقت: عند الكتابة في نافذة المحادثة أو محرر النصوص أو شريط العنوان أو حقول صفحات الويب يختفي كيبورد الطرفية، ويعود عند إخفاء كيبورد الحقل أو عند لمس الطرفية.\n- إصلاح تقطّع العناوين العربية (مثل «محادثة AI»): لا يُطبَّق تباعد الحروف على النص العربي.\n- هيدر مخصص بثيم الواجهة في الإعدادات وحول التطبيق والسياسات والتنزيلات، بدون خلفية الزجاج الرمادية خلف الأزرار.\n- النوافذ العائمة (الملفات والمشغل والمحادثة) تتبع الإصبع عند السحب وتغيير الحجم في الواجهة العربية.",
           "downloadURL": "https://github.com/za7ef/nexus-term/releases/download/v1.5-b9/NexusTerm-1.5-b9.ipa",
           "size": 3059393,
-          "minOSVersion": "17.0",
-          "prerelease": false,
-          "beta": false
-        },
-        {
-          "bundleIdentifier": "com.za7ef.nexusterm",
-          "version": "1.4",
-          "buildVersion": "8",
-          "date": "2026-12-01T23:27:15Z",
-          "localizedDescription": "الإصدار 1.4:\n\n- كل عارضات الملفات (الصور، والنصوص ومحررها، وPDF، والعرض الست عشري) تفتح في نوافذ عائمة بثيم الواجهة بدل ملء الشاشة: سحب وتغيير الحجم وتصغير وإغلاق، ويمكن فتح عدة نوافذ معًا. الصوت والفيديو يفتحان في المشغل العائم.\n- ملف README.txt الافتراضي يتبع لغة التطبيق.",
-          "downloadURL": "https://github.com/za7ef/nexus-term/releases/download/v1.4-b8/NexusTerm-1.4-b8.ipa",
-          "size": 3048161,
           "minOSVersion": "17.0",
           "prerelease": false,
           "beta": false
