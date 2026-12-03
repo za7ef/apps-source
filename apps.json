@@ -88,6 +88,16 @@
       "tintColor": "#AACFD1",
       "category": "developer",
       "includePrereleases": false
+    },
+    {
+      "repo": "za7ef/wabar",
+      "name": "وبار",
+      "subtitle": "لعبة رعب في رمال الربع الخالي",
+      "localizedDescription": "لعبة رعب ثنائية ونص الأبعاد تمشي فيها بالليل بين خرايب وبار المدفونة بالرمل، معك فانوس وبندقية أم خمس وخنجر. الرسم كرتوني مظلم، والصوت تسجيلات حقيقية للريح والخطوات والسلاح. لسا تجريبية وتتحدث أول بأول.",
+      "icon": "icons/wabar.png",
+      "tintColor": "#C8873A",
+      "category": "games",
+      "includePrereleases": false
     }
   ]
 }
