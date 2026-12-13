@@ -552,6 +552,36 @@
         }
       ],
       "appPermissions": {}
+    },
+    {
+      "name": "Project M",
+      "bundleIdentifier": "io.github.za7ef.projectm",
+      "developerName": "za7ef",
+      "subtitle": "تواصل خاص مشفّر",
+      "localizedDescription": "تطبيق تواصل خاص بتشفير من طرف لطرف، ورسائل تُحفظ مشفّرة حتى يستلمها الطرف الآخر.",
+      "iconURL": "https://raw.githubusercontent.com/za7ef/apps-source/main/icons/project-m.png",
+      "tintColor": "#0A84FF",
+      "category": "social",
+      "version": "1.0",
+      "versionDate": "2026-12-13T13:06:57Z",
+      "versionDescription": "الإصدار الأول من Project M (المرحلة الأولى: الرسائل).\n\n- محادثات فردية مشفّرة من طرف لطرف وفق مواصفات X3DH وDouble Ratchet، منفّذة بمكتبة CryptoKit المدمجة دون مكتبات خارجية.\n- تخزين الرسائل المشفّرة على الخادم حتى يتصل المستلم، ثم حذفها فور الاستلام.\n- رقم أمان لكل محادثة، وتنبيه عند تغيّر مفتاح الطرف الآخر.\n- تفاعلات على الرسائل، وإشعار القراءة، وإعادة الإرسال عند الفشل.\n- واجهة Liquid Glass بنمط iOS 26، بالوضعين الفاتح والداكن.\n- صفحة «حول التطبيق»، وسياستا الاستخدام والخصوصية، وتنبيه بالتحديثات الجديدة.",
+      "downloadURL": "https://github.com/za7ef/project-m/releases/download/v1.0-b1/ProjectM.ipa",
+      "size": 613062,
+      "versions": [
+        {
+          "bundleIdentifier": "io.github.za7ef.projectm",
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-13T13:06:57Z",
+          "localizedDescription": "الإصدار الأول من Project M (المرحلة الأولى: الرسائل).\n\n- محادثات فردية مشفّرة من طرف لطرف وفق مواصفات X3DH وDouble Ratchet، منفّذة بمكتبة CryptoKit المدمجة دون مكتبات خارجية.\n- تخزين الرسائل المشفّرة على الخادم حتى يتصل المستلم، ثم حذفها فور الاستلام.\n- رقم أمان لكل محادثة، وتنبيه عند تغيّر مفتاح الطرف الآخر.\n- تفاعلات على الرسائل، وإشعار القراءة، وإعادة الإرسال عند الفشل.\n- واجهة Liquid Glass بنمط iOS 26، بالوضعين الفاتح والداكن.\n- صفحة «حول التطبيق»، وسياستا الاستخدام والخصوصية، وتنبيه بالتحديثات الجديدة.",
+          "downloadURL": "https://github.com/za7ef/project-m/releases/download/v1.0-b1/ProjectM.ipa",
+          "size": 613062,
+          "minOSVersion": "26.0",
+          "prerelease": false,
+          "beta": false
+        }
+      ],
+      "appPermissions": {}
     }
   ],
   "news": []
