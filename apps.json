@@ -98,6 +98,16 @@
       "tintColor": "#C8873A",
       "category": "games",
       "includePrereleases": false
+    },
+    {
+      "repo": "za7ef/project-m",
+      "name": "Project M",
+      "subtitle": "تواصل خاص مشفّر",
+      "localizedDescription": "تطبيق تواصل خاص بتشفير من طرف لطرف، ورسائل تُحفظ مشفّرة حتى يستلمها الطرف الآخر.",
+      "icon": "icons/project-m.png",
+      "tintColor": "#0A84FF",
+      "category": "social",
+      "includePrereleases": false
     }
   ]
 }
