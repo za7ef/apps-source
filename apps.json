@@ -9,11 +9,11 @@
   "apps": [
     {
       "repo": "za7ef/m-app",
-      "name": "M",
+      "name": "سهرة (Sahra)",
       "subtitle": "تطبيق البث",
-      "localizedDescription": "تطبيق M للبث على أجهزة آيفون.",
-      "icon": "icons/m.png",
-      "tintColor": "#5B6CFF",
+      "localizedDescription": "تطبيق «سهرة» للبث على أجهزة آيفون (كان اسمه سابقًا M).",
+      "icon": "icons/sahra.png",
+      "tintColor": "#E50914",
       "category": "entertainment",
       "includePrereleases": false
     },
